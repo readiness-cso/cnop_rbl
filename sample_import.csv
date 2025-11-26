@@ -1,0 +1,6 @@
+NomorOrder,NamaCustomer,Status,Tanggal,Keterangan
+ORD001,PT Maju Jaya,Ongoing,2025-01-15,Proses pengiriman
+ORD002,CV Berkah,Issue,2025-01-16,Menunggu konfirmasi
+ORD003,UD Sejahtera,OA,2025-01-17,Order approved
+ORD004,PT Global,Ongoing,2025-01-18,Dalam proses
+ORD005,CV Sukses,Ongoing,2025-01-19,Siap kirim
